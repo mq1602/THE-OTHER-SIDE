@@ -1,0 +1,2197 @@
+fileFormatVersion: 2
+guid: c86fb4b5f1bf2414584a1fbb304c7988
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 178143385378527306
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_0"
+  - first:
+      213: 6228921210645277976
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_1"
+  - first:
+      213: -254865109459590144
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_2"
+  - first:
+      213: 9062452309718151438
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_3"
+  - first:
+      213: 5408604756047198623
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_4"
+  - first:
+      213: -116837439482831911
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_5"
+  - first:
+      213: -9003518120073124084
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_6"
+  - first:
+      213: 5242859749519152125
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_7"
+  - first:
+      213: 8035131702592828965
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_8"
+  - first:
+      213: 5659259286194000090
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_9"
+  - first:
+      213: 496957355743722368
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_10"
+  - first:
+      213: 3230166646902002885
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_11"
+  - first:
+      213: 6818091751693261787
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_12"
+  - first:
+      213: -622953885592297392
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_13"
+  - first:
+      213: -7309135533796839413
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_14"
+  - first:
+      213: -1366394348442489601
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_15"
+  - first:
+      213: 3433963644937936050
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_16"
+  - first:
+      213: -6706766199401158633
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_17"
+  - first:
+      213: -8325238335625818509
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_18"
+  - first:
+      213: 6395838199568604447
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_19"
+  - first:
+      213: -2384925053261523157
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_20"
+  - first:
+      213: -5181474132758797953
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_21"
+  - first:
+      213: -9091213702256931286
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_22"
+  - first:
+      213: -6949954845868700619
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_23"
+  - first:
+      213: -9044436802762956806
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_24"
+  - first:
+      213: 873352298221359190
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_25"
+  - first:
+      213: 4338487199530914744
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_26"
+  - first:
+      213: -3856891253449919107
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_27"
+  - first:
+      213: -5957962947474728152
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_28"
+  - first:
+      213: 8124288003593233281
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_29"
+  - first:
+      213: -3612313954859543091
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_30"
+  - first:
+      213: 2662137658986896188
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_31"
+  - first:
+      213: -6335172636065443975
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_32"
+  - first:
+      213: 6639020135103851229
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_33"
+  - first:
+      213: 3482948848708268541
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_34"
+  - first:
+      213: 983442046802579188
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_35"
+  - first:
+      213: -5671064598363629695
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_36"
+  - first:
+      213: 8056261985932665
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_37"
+  - first:
+      213: -6694143727786127852
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_38"
+  - first:
+      213: 5022422973613720579
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_39"
+  - first:
+      213: 4416449790763667229
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_40"
+  - first:
+      213: 682253331121660954
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_41"
+  - first:
+      213: 7595591002171256224
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_42"
+  - first:
+      213: 3799164147363853608
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_43"
+  - first:
+      213: 2124141183145758510
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_44"
+  - first:
+      213: -1186349860934933483
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_45"
+  - first:
+      213: -5383367872065857317
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_46"
+  - first:
+      213: -8963513451302115758
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_47"
+  - first:
+      213: 3006620580975662600
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_48"
+  - first:
+      213: -8722745211053909896
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_49"
+  - first:
+      213: 1979222001272109068
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_50"
+  - first:
+      213: 1319978977911356786
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_51"
+  - first:
+      213: 5861771519992742881
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_52"
+  - first:
+      213: -6547626496409567375
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_53"
+  - first:
+      213: -3792613067770935807
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_54"
+  - first:
+      213: -486647487346966380
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_55"
+  - first:
+      213: -3208562154678317709
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_56"
+  - first:
+      213: -2079547565503081135
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_57"
+  - first:
+      213: 8110440234464253850
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_58"
+  - first:
+      213: 4434046455779161044
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_59"
+  - first:
+      213: -2542235597425615821
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_60"
+  - first:
+      213: -6553143577552334947
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_61"
+  - first:
+      213: 3027793254547659956
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_62"
+  - first:
+      213: 1483989376507827859
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_63"
+  - first:
+      213: -9055307331246984662
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_64"
+  - first:
+      213: 357922027138848210
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_65"
+  - first:
+      213: 4103760434479709932
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_66"
+  - first:
+      213: 414922959717574242
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_67"
+  - first:
+      213: 4545364299274751828
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_68"
+  - first:
+      213: -2784408010740823353
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_69"
+  - first:
+      213: 7901723065752093958
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_70"
+  - first:
+      213: 2588627207462322593
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_71"
+  - first:
+      213: 2576574694876579312
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_72"
+  - first:
+      213: 1330348305117155312
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_73"
+  - first:
+      213: 7492876094836850612
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_74"
+  - first:
+      213: -374406483486751349
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_75"
+  - first:
+      213: 7426746924133923423
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_76"
+  - first:
+      213: -1828892203839853858
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_77"
+  - first:
+      213: -5692164949308560661
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_78"
+  - first:
+      213: 6156551273394732965
+    second: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_79"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_0"
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 897
+        width: 47
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4892941774e87200800000000000000
+      internalID: 178143385378527306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_1"
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 906
+        width: 83
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d686eb6d2917650800000000000000
+      internalID: 6228921210645277976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_2"
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 896
+        width: 97
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00425058889867cf0800000000000000
+      internalID: -254865109459590144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_3"
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 919
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e013baa5c5c44cd70800000000000000
+      internalID: 9062452309718151438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_4"
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 919
+        width: 150
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f997eae9e593f0b40800000000000000
+      internalID: 5408604756047198623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_5"
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 928
+        width: 107
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dbd823c7f8e06ef0800000000000000
+      internalID: -116837439482831911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_6"
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 946
+        width: 137
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07af34f8f31d0380800000000000000
+      internalID: -9003518120073124084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_7"
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 917
+        width: 134
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df358411a2162c840800000000000000
+      internalID: 5242859749519152125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_8"
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 770
+        width: 88
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526768826b5828f60800000000000000
+      internalID: 8035131702592828965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_9"
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 770
+        width: 89
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad09c65365ab98e40800000000000000
+      internalID: 5659259286194000090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_10"
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 775
+        width: 52
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b3f91051c85e600800000000000000
+      internalID: 496957355743722368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_11"
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 770
+        width: 105
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c498e1837bd3dc20800000000000000
+      internalID: 3230166646902002885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_12"
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 791
+        width: 40
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb92b9035abe9e50800000000000000
+      internalID: 6818091751693261787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_13"
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 787
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05062d9ddb2da57f0800000000000000
+      internalID: -622953885592297392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_14"
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 805
+        width: 137
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00badc15fbb09a90800000000000000
+      internalID: -7309135533796839413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_15"
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 789
+        width: 113
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcebfd5497990de0800000000000000
+      internalID: -1366394348442489601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_16"
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 770
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc912cbdb3e7af20800000000000000
+      internalID: 3433963644937936050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_17"
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 770
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718e815fca7cce2a0800000000000000
+      internalID: -6706766199401158633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_18"
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 770
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e0f8eb7dfc67c80800000000000000
+      internalID: -8325238335625818509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_19"
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 770
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d1926b4f492c850800000000000000
+      internalID: 6395838199568604447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_20"
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 770
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27da68cc4b07eed0800000000000000
+      internalID: -2384925053261523157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_21"
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 631
+        width: 50
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7169089ab4b718b0800000000000000
+      internalID: -5181474132758797953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_22"
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 638
+        width: 88
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ecfcb1e4585d180800000000000000
+      internalID: -9091213702256931286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_23"
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 665
+        width: 73
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ccdfed3eccc8f90800000000000000
+      internalID: -6949954845868700619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_24"
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 658
+        width: 75
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff18d9b5a4bb7280800000000000000
+      internalID: -9044436802762956806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_25"
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 654
+        width: 41
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650514bb945ce1c00800000000000000
+      internalID: 873352298221359190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_26"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 668
+        width: 80
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b39e962f17653c30800000000000000
+      internalID: 4338487199530914744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_27"
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 654
+        width: 54
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d757ec4f6d1997ac0800000000000000
+      internalID: -3856891253449919107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_28"
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 651
+        width: 36
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b54d21440115da0800000000000000
+      internalID: -5957962947474728152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_29"
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 533
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183642b15e44fb070800000000000000
+      internalID: 8124288003593233281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_30"
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 535
+        width: 131
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5196fc89b7eddc0800000000000000
+      internalID: -3612313954859543091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_31"
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 535
+        width: 80
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b9a13a810d1f420800000000000000
+      internalID: 2662137658986896188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_32"
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 534
+        width: 110
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f4b8c7d02f418a0800000000000000
+      internalID: -6335172636065443975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_33"
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 534
+        width: 63
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddae78943a9822c50800000000000000
+      internalID: 6639020135103851229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_34"
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 540
+        width: 103
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df1bc12468be55030800000000000000
+      internalID: 3482948848708268541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_35"
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 526
+        width: 34
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fec9d0c453e5ad00800000000000000
+      internalID: 983442046802579188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_36"
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 519
+        width: 36
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1871e3c5bc45c41b0800000000000000
+      internalID: -5671064598363629695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_37"
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 418
+        width: 78
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97593e9a02f9c1000800000000000000
+      internalID: 8056261985932665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_38"
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 412
+        width: 93
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e06e52fbf9913a0800000000000000
+      internalID: -6694143727786127852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_39"
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 429
+        width: 118
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304c106a51b33b540800000000000000
+      internalID: 5022422973613720579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_40"
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 405
+        width: 88
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f01d27fa16a4d30800000000000000
+      internalID: 4416449790763667229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_41"
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 386
+        width: 52
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1465583ac9d77900800000000000000
+      internalID: 682253331121660954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_42"
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 412
+        width: 39
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad2297f5c5f86960800000000000000
+      internalID: 7595591002171256224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_43"
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 393
+        width: 38
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825b507c9a759b430800000000000000
+      internalID: 3799164147363853608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_44"
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 393
+        width: 29
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f4e22e6277a7d10800000000000000
+      internalID: 2124141183145758510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_45"
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 269
+        width: 78
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514a3a7461d398fe0800000000000000
+      internalID: -1186349860934933483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_46"
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 288
+        width: 72
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd89342517f6a45b0800000000000000
+      internalID: -5383367872065857317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_47"
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 296
+        width: 71
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256a3bbb1043b9380800000000000000
+      internalID: -8963513451302115758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_48"
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 293
+        width: 75
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806de671d79a9b920800000000000000
+      internalID: 3006620580975662600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_49"
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 280
+        width: 44
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87854e4127592f680800000000000000
+      internalID: -8722745211053909896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_50"
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 285
+        width: 35
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08367d7ceb977b10800000000000000
+      internalID: 1979222001272109068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_51"
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 288
+        width: 53
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27db36903e1815210800000000000000
+      internalID: 1319978977911356786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_52"
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 277
+        width: 41
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e34ba3f322395150800000000000000
+      internalID: 5861771519992742881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_53"
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 269
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f729f64682225a0800000000000000
+      internalID: -6547626496409567375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_54"
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 268
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106420d428eed5bc0800000000000000
+      internalID: -3792613067770935807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_55"
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 269
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49009d940b41f39f0800000000000000
+      internalID: -486647487346966380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_56"
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 268
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d03a258b5e873d0800000000000000
+      internalID: -3208562154678317709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_57"
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 268
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15519a0d186f323e0800000000000000
+      internalID: -2079547565503081135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_58"
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 156
+        width: 76
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97174b1c621e8070800000000000000
+      internalID: 8110440234464253850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_59"
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 167
+        width: 74
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3fb4a42c5e88d30800000000000000
+      internalID: 4434046455779161044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_60"
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 168
+        width: 76
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33cd718813a28bcd0800000000000000
+      internalID: -2542235597425615821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_61"
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 192
+        width: 76
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f4cd1e2ae8e05a0800000000000000
+      internalID: -6553143577552334947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_62"
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 146
+        width: 31
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc13ae4ce1e40a20800000000000000
+      internalID: 3027793254547659956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_63"
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 144
+        width: 36
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396d335b970389410800000000000000
+      internalID: 1483989376507827859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_64"
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 152
+        width: 29
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22780595f5155280800000000000000
+      internalID: -9055307331246984662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_65"
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 151
+        width: 30
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d516e4ff2897f400800000000000000
+      internalID: 357922027138848210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_66"
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 167
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee377c5f5c73f830800000000000000
+      internalID: 4103760434479709932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_67"
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 169
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266ae17cb3a12c500800000000000000
+      internalID: 414922959717574242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_68"
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 169
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f83017fb0641f30800000000000000
+      internalID: 4545364299274751828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_69"
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 169
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca8a0aaaabcb59d0800000000000000
+      internalID: -2784408010740823353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_70"
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 169
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6050aaf534f88ad60800000000000000
+      internalID: 7901723065752093958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_71"
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 169
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a104b4eab6ace320800000000000000
+      internalID: 2588627207462322593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_72"
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 138
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f50161a805d1c320800000000000000
+      internalID: 2576574694876579312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_73"
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 11
+        width: 60
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff0d0a2cb8567210800000000000000
+      internalID: 1330348305117155312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_74"
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 27
+        width: 48
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf34cafb1b0cf760800000000000000
+      internalID: 7492876094836850612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_75"
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 27
+        width: 51
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b854b267947ddcaf0800000000000000
+      internalID: -374406483486751349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_76"
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 18
+        width: 32
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a3ab99afa111760800000000000000
+      internalID: 7426746924133923423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_77"
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 32
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edae4a10b387e96e0800000000000000
+      internalID: -1828892203839853858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_78"
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 6
+        width: 37
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beaa881132e5101b0800000000000000
+      internalID: -5692164949308560661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_79"
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 39
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5affb2ca3c6707550800000000000000
+      internalID: 6156551273394732965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_0": 178143385378527306
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_1": 6228921210645277976
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_10": 496957355743722368
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_11": 3230166646902002885
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_12": 6818091751693261787
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_13": -622953885592297392
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_14": -7309135533796839413
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_15": -1366394348442489601
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_16": 3433963644937936050
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_17": -6706766199401158633
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_18": -8325238335625818509
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_19": 6395838199568604447
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_2": -254865109459590144
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_20": -2384925053261523157
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_21": -5181474132758797953
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_22": -9091213702256931286
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_23": -6949954845868700619
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_24": -9044436802762956806
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_25": 873352298221359190
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_26": 4338487199530914744
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_27": -3856891253449919107
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_28": -5957962947474728152
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_29": 8124288003593233281
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_3": 9062452309718151438
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_30": -3612313954859543091
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_31": 2662137658986896188
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_32": -6335172636065443975
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_33": 6639020135103851229
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_34": 3482948848708268541
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_35": 983442046802579188
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_36": -5671064598363629695
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_37": 8056261985932665
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_38": -6694143727786127852
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_39": 5022422973613720579
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_4": 5408604756047198623
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_40": 4416449790763667229
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_41": 682253331121660954
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_42": 7595591002171256224
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_43": 3799164147363853608
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_44": 2124141183145758510
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_45": -1186349860934933483
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_46": -5383367872065857317
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_47": -8963513451302115758
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_48": 3006620580975662600
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_49": -8722745211053909896
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_5": -116837439482831911
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_50": 1979222001272109068
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_51": 1319978977911356786
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_52": 5861771519992742881
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_53": -6547626496409567375
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_54": -3792613067770935807
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_55": -486647487346966380
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_56": -3208562154678317709
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_57": -2079547565503081135
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_58": 8110440234464253850
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_59": 4434046455779161044
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_6": -9003518120073124084
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_60": -2542235597425615821
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_61": -6553143577552334947
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_62": 3027793254547659956
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_63": 1483989376507827859
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_64": -9055307331246984662
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_65": 357922027138848210
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_66": 4103760434479709932
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_67": 414922959717574242
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_68": 4545364299274751828
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_69": -2784408010740823353
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_7": 5242859749519152125
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_70": 7901723065752093958
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_71": 2588627207462322593
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_72": 2576574694876579312
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_73": 1330348305117155312
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_74": 7492876094836850612
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_75": -374406483486751349
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_76": 7426746924133923423
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_77": -1828892203839853858
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_78": -5692164949308560661
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_79": 6156551273394732965
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_8": 8035131702592828965
+      "X\xF3a n\u1EC1n, t\xE1ch layer & l\u01B0\u1EDBi 9x9_9": 5659259286194000090
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
