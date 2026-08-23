@@ -50,23 +50,17 @@ public class DeathManager : MonoBehaviour
 
     IEnumerator DeathSequence()
     {
-        // 1. Fade màn hình thành màu đen
         yield return StartCoroutine(FadeToBlack());
 
-        // 2. Hiện dialogue
         dialogueText.text = GetDialogue();
         dialogueText.gameObject.SetActive(true);
 
         yield return new WaitForSeconds(dialogueTime);
 
-        // 3. Ẩn dialogue
         dialogueText.gameObject.SetActive(false);
-
-        // 4. Tăng Loop Used
         loopUsed++;
         UpdateLoopText();
 
-        // 5. Hồi sinh Player
         player.transform.position = respawnPoint.position;
 
         Rigidbody2D rb = player.GetComponent<Rigidbody2D>();
@@ -75,8 +69,6 @@ public class DeathManager : MonoBehaviour
             {
                  rb.linearVelocity = Vector2.zero;
             }
-
-        // 6. Hồi đầy HP
         PlayerHealth health = player.GetComponent<PlayerHealth>();
 
         if (health != null)
@@ -84,7 +76,6 @@ public class DeathManager : MonoBehaviour
             health.currentHealth = health.maxHealth;
             health.SendMessage("UpdateHealthBar");
         }
-        //  7. Unlock skills
 
         PlayerSkills skills = player.GetComponent<PlayerSkills>();
 
@@ -97,7 +88,7 @@ if (skills != null && currentCause == DeathCause.Enemy)
 {
     skills.UnlockAttack();
 }
-        // 7. Fade màn hình trở lại
+     
         yield return StartCoroutine(FadeFromBlack());
 
         isDying = false;

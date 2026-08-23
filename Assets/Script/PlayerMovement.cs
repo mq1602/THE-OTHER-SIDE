@@ -57,8 +57,6 @@ public class PlayerMovement : MonoBehaviour
             animator.SetBool("IsGrounded", isGrounded);
         }
 
-       
-
         if (Keyboard.current.wKey.wasPressedThisFrame &&
             isGrounded &&
             skills.canJump)
@@ -81,8 +79,6 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
-        
-
         rb.linearVelocity = new Vector2(
             moveInput * moveSpeed,
             rb.linearVelocity.y
